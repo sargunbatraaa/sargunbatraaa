@@ -17,7 +17,7 @@ Archived in [`cancer-multiomics-preprints`](https://github.com/sargunbatraaa/can
 
 ## Selected Projects & Laboratory Experience
 
-- [`plant-disease-detection`](https://github.com/sargunbatraaa/plant-disease-detection) (PhytoScan AI): Convolutional neural network plant leaf disease classifier built in Python and TensorFlow/Keras on the PlantVillage dataset.
+- [`plant-disease-detection`](https://github.com/sargunbatraaa/plant-disease-detection) (PhytoScan AI; [Live Demo](https://botanical-disease.lovable.app/)): Convolutional neural network plant leaf disease classifier built in Python and TensorFlow/Keras on the PlantVillage dataset.
 - **Undergraduate Wet-Lab Thesis:** Green phytosynthesis of silver and copper nanoparticles from *Semecarpus anacardium* seed extract, UV-Vis and FTIR characterization, and agar well diffusion antimicrobial assays (*E. coli*, *B. subtilis*).
 - **Industrial & Lab Training:** Project C HPLC Internship at Wockhardt Biotech Park (Waluj); prior molecular biology and microbiology internship at ProGenome Life Science.
 
