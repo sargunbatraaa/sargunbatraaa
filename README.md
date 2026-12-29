@@ -1,26 +1,30 @@
-# Sargunsingh Jasmeetsingh Batra (Sargun Batra)
+# Sargunsingh Jasmeetsingh Batra
 
-Final-year B.Tech Biotechnology student (Minor in AI & Machine Learning) at the Institute of Biosciences and Technology (IBT), MGM University, Chhatrapati Sambhajinagar, and industrial biotechnology intern (HPLC & Project C) at Wockhardt Biotech Park. Focused on integrative multi-omics, epithelial tight-junction signaling, cancer & neurobiology, and applied machine learning for life sciences.
+Final-Year B.Tech Biotechnology (Minor in AI & ML), Institute of Biosciences and Technology (IBT), MGM University, Chhatrapati Sambhajinagar, India; Final-Semester Intern (Project C — HPLC), Wockhardt Biotech Park.
 
-- **ORCID:** https://orcid.org/0009-0002-8314-6947
-- **Email:** sargunbatraa@gmail.com
+My research focuses on cancer multi-omics and proteogenomic data integration, spanning tight-junction biology, neuro-oncology, and solid-tumor deregulation. Alongside computational analyses, I work on applied machine learning and wet-lab biotechnology.
 
-## Published Research & Reports (Academia.edu)
+## Preprints & Research Reports
 
-- **Multi-Omics Comparative Analysis of Bicellular and Tricellular Tight-Junction Genes (TJP1, LSR, MARVELD2, CLDN1, and CLDN4) Across Epithelial Adenocarcinoma Cohorts** (Dec 2026) — TCGA-LUAD/BRCA RNA-seq, CPTAC-LUAD total & phosphoproteomics, cBioPortal somatic profiling, and STRING v12.5 integrated with polarized MDCK II tight-junction biology. ([Academia.edu](https://www.academia.edu/183290848/Multi_Omics_Comparative_Analysis_of_Bicellular_and_Tricellular_Tight_Junction_Genes_TJP1_LSR_MARVELD2_CLDN1_and_CLDN4_Across_Epithelial_Adenocarcinoma_Cohorts_Regulatory_Discordance_Phosphoproteomic_Remodeling_and_Polarized_Epithelial_Context))
-- **Divergent Modes of Oncogenic Deregulation Across Three Solid Tumours: An In-Silico Multi-Omics Comparative Analysis of NFE2L2 in LUSC, CDK1 in LIHC, and FOXM1 in BRCA** (Dec 2026) — Standardized UALCAN, cBioPortal, and STRING v12.5 comparison across LUSC (`NFE2L2`), LIHC (`CDK1`), and BRCA (`FOXM1`). ([Academia.edu](https://www.academia.edu/183293325/Divergent_Modes_of_Oncogenic_Deregulation_Across_Three_Solid_Tumours_An_In_Silico_Multi_Omics_Comparative_Analysis_of_NFE2L2_in_LUSC_CDK1_in_LIHC_and_FOXM1_in_BRCA))
+1. *Multi-Omics Comparative Analysis of Bicellular and Tricellular Tight-Junction Genes (TJP1, LSR, MARVELD2, CLDN1, and CLDN4) Across Epithelial Adenocarcinoma Cohorts: Regulatory Discordance, Phosphoproteomic Remodeling, and Polarized Epithelial Context* (December 2026) — [Academia.edu](https://www.academia.edu/183290848/Multi_Omics_Comparative_Analysis_of_Bicellular_and_Tricellular_Tight_Junction_Genes_TJP1_LSR_MARVELD2_CLDN1_and_CLDN4_Across_Epithelial_Adenocarcinoma_Cohorts_Regulatory_Discordance_Phosphoproteomic_Remodeling_and_Polarized_Epithelial_Context)
+2. *Divergent Modes of Oncogenic Deregulation Across Three Solid Tumours: An In-Silico Multi-Omics Comparative Analysis of NFE2L2 in LUSC, CDK1 in LIHC, and FOXM1 in BRCA* (December 2026) — [Academia.edu](https://www.academia.edu/183293325/Divergent_Modes_of_Oncogenic_Deregulation_Across_Three_Solid_Tumours_An_In_Silico_Multi_Omics_Comparative_Analysis_of_NFE2L2_in_LUSC_CDK1_in_LIHC_and_FOXM1_in_BRCA)
 
-## Projects & Ongoing Research
+**Upcoming / In Preparation**
 
-- **PhytoScan AI (`plant-disease-detection`)** — Convolutional neural network pipeline in Python (TensorFlow/Keras) for early plant leaf disease classification on PlantVillage.
-- **Undergraduate Thesis: Green Nanoparticle Phytosynthesis** — Wet-lab synthesis of Ag and Cu nanoparticles using *Semecarpus anacardium* seed extracts, characterized by UV-Vis and FTIR spectroscopy with antimicrobial assays.
-- **Glioma Multi-Omics Study (In Preparation)** — 18-gene pan-omic integration across CPTAC-GBM, UCSC Xena, TISCH2 single-cell cohorts, STRING v12.5, and external survival validation.
-- **Cancer Multi-Omics Cohort Studies** — Standardized TCGA/CPTAC analyses integrating RNA-seq, proteomics, phosphoproteomics, and pathway networks.
+- *Multi-Omic Regulatory Decoupling Across the Neuro-Glial-Vascular Interface in Human Glioma* (18-gene NGVU multi-omics study; preprint and code releasing December 31, 2026).
 
-## Technical Stack
+## Selected Projects & Laboratory Experience
 
-| Domain | Tools & Methods |
-| :--- | :--- |
-| Computational & ML | Python, Pandas, NumPy, Matplotlib, SciPy, TensorFlow/Keras, Lifelines |
-| Bioinformatics | cBioPortal, UALCAN, UCSC Xena, TISCH2, STRING v12.5, Subio Platform, TCGA/CPTAC |
-| Wet Lab | HPLC, Microbiology, Molecular Biology, Plant Tissue Culture, UV-Vis & FTIR Spectroscopy |
+- [`plant-disease-detection`](https://github.com/sargunbatraaa/plant-disease-detection) (PhytoScan AI): Convolutional neural network plant leaf disease classifier built in Python and TensorFlow/Keras on the PlantVillage dataset.
+- **Undergraduate Wet-Lab Thesis:** Green phytosynthesis of silver and copper nanoparticles from *Semecarpus anacardium* seed extract, UV-Vis and FTIR characterization, and agar well diffusion antimicrobial assays (*E. coli*, *B. subtilis*).
+- **Industrial & Lab Training:** Project C HPLC Internship at Wockhardt Biotech Park (Waluj); prior molecular biology and microbiology internship at ProGenome Life Science.
+
+## Technical & Wet-Lab Skills
+
+- **Computational & Bioinformatics:** Python (Pandas, NumPy, SciPy, TensorFlow/Keras), TCGA/CPTAC multi-omics integration, UCSC Xena, cBioPortal, UALCAN, TISCH2, STRING, UseGalaxy, Subio Platform.
+- **Wet-Lab & Analytical:** HPLC operation, microbiology & aseptic technique, stem/embryonic cell culture observation, green nanoparticle synthesis, UV-Vis & FTIR spectroscopy, antimicrobial assays.
+
+## Contact & Academic Profiles
+
+- **Email:** [sargunbatraa@gmail.com](mailto:sargunbatraa@gmail.com)
+- **ORCID:** [0009-0002-8314-6947](https://orcid.org/0009-0002-8314-6947)
