@@ -28,3 +28,4 @@ My research focuses on cancer multi-omics and proteogenomic data integration, sp
 
 - **Email:** [sargunbatraa@gmail.com](mailto:sargunbatraa@gmail.com)
 - **ORCID:** [0009-0002-8314-6947](https://orcid.org/0009-0002-8314-6947)
+- **Academia.edu:** [mgmuhs.academia.edu/SargunsinghBatra](https://mgmuhs.academia.edu/SargunsinghBatra)
