@@ -6,6 +6,8 @@ My research focuses on cancer multi-omics and proteogenomic data integration, sp
 
 ## Preprints & Research Reports
 
+Archived in [`cancer-multiomics-preprints`](https://github.com/sargunbatraaa/cancer-multiomics-preprints):
+
 1. *Multi-Omics Comparative Analysis of Bicellular and Tricellular Tight-Junction Genes (TJP1, LSR, MARVELD2, CLDN1, and CLDN4) Across Epithelial Adenocarcinoma Cohorts: Regulatory Discordance, Phosphoproteomic Remodeling, and Polarized Epithelial Context* (December 2026) — [Academia.edu](https://www.academia.edu/183290848/Multi_Omics_Comparative_Analysis_of_Bicellular_and_Tricellular_Tight_Junction_Genes_TJP1_LSR_MARVELD2_CLDN1_and_CLDN4_Across_Epithelial_Adenocarcinoma_Cohorts_Regulatory_Discordance_Phosphoproteomic_Remodeling_and_Polarized_Epithelial_Context)
 2. *Divergent Modes of Oncogenic Deregulation Across Three Solid Tumours: An In-Silico Multi-Omics Comparative Analysis of NFE2L2 in LUSC, CDK1 in LIHC, and FOXM1 in BRCA* (December 2026) — [Academia.edu](https://www.academia.edu/183293325/Divergent_Modes_of_Oncogenic_Deregulation_Across_Three_Solid_Tumours_An_In_Silico_Multi_Omics_Comparative_Analysis_of_NFE2L2_in_LUSC_CDK1_in_LIHC_and_FOXM1_in_BRCA)
 
